@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0d0d0f;
+  color: white;
+}
+
+
+
+
+.NavItems {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 70px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252529;
+  background: #0d0d0f;
+}
+
+.Navlogo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.NavMenu ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.NavAnchor {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.NavAnchor:hover {
+  color: white;
+}
+
+
+
+.Hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.HeroContent {
+  max-width: 800px;
+}
+
+.HeroTag,
+.SmallTitle {
+  color: #7c8cff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.Hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.Hero h1 span,
+.SectionHeading h2 span,
+.AboutText h2 span {
+  color: #7c8cff;
+}
+
+.HeroText {
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: auto;
+}
+
+.HeroButtons {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.PrimaryBtn,
+.SecondaryBtn {
+  padding: 13px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.PrimaryBtn {
+  background: #7c8cff;
+  color: white;
+}
+
+.SecondaryBtn {
+  border: 1px solid #333;
+  color: white;
+}
+
+
+
+.Features,
+.Services {
+  padding: 100px 8%;
+}
+
+.SectionHeading {
+  max-width: 650px;
+  margin-bottom: 50px;
+}
+
+.SectionHeading h2,
+.AboutText h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.SectionHeading>p:last-child,
+.AboutText>p {
+  color: #999;
+  line-height: 1.7;
+}
+
+
+
+.CardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.FeatureCard {
+  padding: 30px;
+  border: 1px solid #29292e;
+  border-radius: 12px;
+  background: #141416;
+}
+
+.FeatureCard:hover {
+  border-color: #555;
+}
+
+.FeatureCard.important {
+  border-color: #7c8cff;
+}
+
+.CardNumber {
+  color: #7c8cff;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.FeatureCard h3 {
+  margin-bottom: 12px;
+}
+
+.FeatureCard p {
+  color: #999;
+  line-height: 1.6;
+}
+
+.Important {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 12px;
+  background: #252735;
+  padding: 5px 9px;
+  border-radius: 5px;
+  color: #9ca7ff;
+}
+
+
+
+.About {
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  background: #111113;
+}
+
+.AboutText {
+  max-width: 600px;
+}
+
+.AboutText h2 {
+  margin-bottom: 25px;
+}
+
+.Status {
+  margin-top: 25px;
+  color: #7c8cff !important;
+}
+
+.AboutBox {
+  padding: 40px;
+  border: 1px solid #29292e;
+  border-radius: 12px;
+  background: #171719;
+}
+
+.AboutBox h3 {
+  margin-bottom: 15px;
+}
+
+.AboutBox p {
+  color: #aaa;
+}
+
+.Success {
+  display: inline-block;
+  margin-top: 20px;
+  color: #7c8cff;
+}
+
+
+
+.ServiceList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.ServiceItem {
+  padding: 25px;
+  border-bottom: 1px solid #29292e;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ServiceItem span {
+  color: #7c8cff;
+}
+
+.ServiceItem h3 {
+  font-weight: normal;
+}
+
+
+
+.Footer {
+  padding: 50px 8%;
+  border-top: 1px solid #29292e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Footer h2 {
+  margin-bottom: 8px;
+}
+
+.Footer p {
+  color: #888;
+}
+
+.Copyright {
+  font-size: 13px;
+}
+
+
+
+@media (max-width: 800px) {
+
+  .Hero h1 {
+    font-size: 45px;
+  }
+
+  .CardGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .About {
+    grid-template-columns: 1fr;
+  }
+
+  .Footer {
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .NavMenu {
+    display: none;
+  }
+
+  .CardGrid,
+  .ServiceList {
+    grid-template-columns: 1fr;
+  }
+
+  .HeroButtons {
+    flex-direction: column;
+  }
+
+}
